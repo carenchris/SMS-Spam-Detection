@@ -1,8 +1,6 @@
-\# SMS Spam Detection
+**SMS Spam Detection**
 
-
-
-\## Project Overview
+ Project Overview
 
 This project focuses on analysing SMS messages to understand the differences between spam and legitimate (ham) messages.
 
@@ -27,8 +25,7 @@ The project uses Python and data analysis techniques to explore and prepare the 
 \- Scikit-learn
 
 
-
-\## Work Completed
+**Work Completed**
 
 \- Data loading and inspection
 
@@ -44,13 +41,13 @@ The project uses Python and data analysis techniques to explore and prepare the 
 
 
 
-\## Current Status
+**Current Status**
 
 Data exploration and preprocessing completed. Machine learning implementation is planned for a future stage.
 
 
 
-\## Future Work
+** Future Work**
 
 \- TF-IDF vectorization
 
