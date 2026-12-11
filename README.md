@@ -1,4 +1,4 @@
-**SMS Spam Detection**
+## **SMS Spam Detection**
 
  Project Overview
 
@@ -10,7 +10,7 @@ The project uses Python and data analysis techniques to explore and prepare the 
 
 
 
-\## Tools and Libraries
+ **Tools and Libraries**
 
 \- Python
 
@@ -47,7 +47,7 @@ Data exploration and preprocessing completed. Machine learning implementation is
 
 
 
-** Future Work**
+**Future Work**
 
 \- TF-IDF vectorization
 
